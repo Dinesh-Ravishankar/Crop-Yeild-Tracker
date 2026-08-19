@@ -1,0 +1,6 @@
+Season,CropName,LandAreaAcres,IrrigationType,SoilType,SeedCost,FertilizerCost,PesticideCost,LaborCost,MiscCost,YieldKg,SellingPrice
+Summer 2024,Corn,2.2,Sprinkler,Sandy Loam,6200,4100,1300,5200,1200,5100,19.5
+Spring 2024,Cotton,1.9,Canal,Black Soil,5600,3800,1700,6400,1100,1650,72.0
+Yearly 2024,Sugarcane,3.4,Borewell,Clay,18000,11500,4200,15000,3200,118000,3.8
+Monsoon 2024,Rice,2.8,Rainfed,Clay,7400,5200,2100,8600,1800,5600,31.2
+Winter 2024,Wheat,2.1,Canal,Loamy,5100,3450,950,4300,900,2680,24.8

@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-brand: #4ADE80;
+  --color-brand-subtle: rgba(74, 222, 128, 0.12);
+  --color-bg-1: hsl(110, 35%, 97%);
+  --color-bg-2: hsl(110, 30%, 99%);
+  --color-text-primary: #1F2937;
+  --color-text-secondary: #4B5563;
+  --radius-lg: 0.75rem;
+  --transition-normal: 200ms ease;
+}
+
+html { color-scheme: light; }
+
+body {
+  @apply bg-neutral-bg1 text-text-primary font-sans antialiased;
+  min-height: 100vh;
+}
+
+*:focus-visible {
+  @apply outline-none ring-2 ring-brand ring-offset-2 ring-offset-neutral-bg1;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { @apply bg-neutral-bg2; }
+::-webkit-scrollbar-thumb { @apply bg-neutral-bg5 rounded-full; }
+::-webkit-scrollbar-thumb:hover { @apply bg-neutral-bg6; }
+
+@layer components {
+  .glass {
+    @apply backdrop-blur-md bg-white/5 border border-border;
+  }
+  .glass-card {
+    @apply backdrop-blur-md bg-neutral-bg2/80 border border-border rounded-xl shadow-card
+           transition-all duration-200 hover:shadow-glow hover:border-brand/35;
+  }
+  .glass-panel {
+    @apply backdrop-blur-lg bg-neutral-bg2/60 border border-border-subtle;
+  }
+  .btn-primary {
+    @apply bg-brand text-neutral-bg1 font-semibold px-5 py-2.5 rounded-lg
+           hover:bg-brand-hover transition-all duration-200 shadow-glow
+           hover:shadow-glow-lg active:scale-95;
+  }
+  .btn-secondary {
+    @apply bg-neutral-bg4 text-text-primary font-medium px-5 py-2.5 rounded-lg
+           hover:bg-neutral-bg5 hover:shadow-glow border border-border transition-all duration-200 active:scale-95;
+  }
+  .input-field {
+    @apply w-full bg-neutral-bg3 border border-border text-text-primary placeholder-text-muted
+           rounded-lg px-4 py-2.5 focus:border-brand focus:bg-neutral-bg4
+           transition-all duration-200 outline-none;
+  }
+  .stat-card {
+    @apply glass-card p-5 flex flex-col gap-1 hover:-translate-y-0.5;
+  }
+}
+
+@layer utilities {
+  .animate-in {
+    animation: fadeIn 0.3s ease-out, slideUp 0.4s ease-out;
+  }
+}
